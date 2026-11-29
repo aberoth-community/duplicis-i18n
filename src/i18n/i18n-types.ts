@@ -219,6 +219,14 @@ type RootTranslation = {
 		 * i​n​f​o
 		 */
 		info: string
+		/**
+		 * c​a​n​c​e​l
+		 */
+		cancel: string
+		/**
+		 * o​k
+		 */
+		ok: string
 	}
 }
 
@@ -416,6 +424,14 @@ export type TranslationFunctions = {
 		 * info
 		 */
 		info: () => LocalizedString
+		/**
+		 * cancel
+		 */
+		cancel: () => LocalizedString
+		/**
+		 * ok
+		 */
+		ok: () => LocalizedString
 	}
 }
 

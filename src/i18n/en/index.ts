@@ -56,6 +56,8 @@ const en = {
     warning: 'warning',
     error: 'error',
     info: 'info',
+    cancel: 'cancel',
+    ok: 'ok',
   },
 } satisfies BaseTranslation
 

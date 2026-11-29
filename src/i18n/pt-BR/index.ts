@@ -57,6 +57,8 @@ const ptBR = {
     warning: 'aviso',
     error: 'erro',
     info: 'info',
+    cancel: 'cancelar',
+    ok: 'ok',
   },
 } satisfies BaseTranslation
 
