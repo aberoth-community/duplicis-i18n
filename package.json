@@ -1,7 +1,7 @@
 {
   "name": "@duplicis/i18n",
   "description": "Duplicis i18n & translations",
-  "version": "1.0.0",
+  "version": "1.1.0-beta",
   "type": "module",
   "main": "./src/index.ts",
   "exports": {
