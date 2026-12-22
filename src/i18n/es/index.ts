@@ -15,6 +15,12 @@ const es = {
     connected: '¡Conectado!',
     exit: 'Saliendo...',
   },
+  update: {
+    checking: 'Buscando actualizaciones...',
+    downloading: 'Descargando la actualización {version:string}...',
+    installing: 'Instalando la actualización {version:string}...',
+    restart: 'Duplicis se reiniciará cuando termine la actualización.',
+  },
   auth: {
     new_character: 'nuevo personaje',
     login: 'entrar',

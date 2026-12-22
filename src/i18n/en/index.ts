@@ -14,6 +14,12 @@ const en = {
     connected: 'Connected!',
     exit: 'Exiting...',
   },
+  update: {
+    checking: 'Checking for updates...',
+    downloading: 'Downloading update {version:string}...',
+    installing: 'Installing update {version:string}...',
+    restart: 'Duplicis will restart when the update finishes.',
+  },
   auth: {
     new_character: 'new character',
     login: 'login',

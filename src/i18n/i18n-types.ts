@@ -63,6 +63,26 @@ type RootTranslation = {
 		 */
 		exit: string
 	}
+	update: {
+		/**
+		 * C​h​e​c​k​i​n​g​ ​f​o​r​ ​u​p​d​a​t​e​s​.​.​.
+		 */
+		checking: string
+		/**
+		 * D​o​w​n​l​o​a​d​i​n​g​ ​u​p​d​a​t​e​ ​{​v​e​r​s​i​o​n​}​.​.​.
+		 * @param {string} version
+		 */
+		downloading: RequiredParams<'version'>
+		/**
+		 * I​n​s​t​a​l​l​i​n​g​ ​u​p​d​a​t​e​ ​{​v​e​r​s​i​o​n​}​.​.​.
+		 * @param {string} version
+		 */
+		installing: RequiredParams<'version'>
+		/**
+		 * D​u​p​l​i​c​i​s​ ​w​i​l​l​ ​r​e​s​t​a​r​t​ ​w​h​e​n​ ​t​h​e​ ​u​p​d​a​t​e​ ​f​i​n​i​s​h​e​s​.
+		 */
+		restart: string
+	}
 	auth: {
 		/**
 		 * n​e​w​ ​c​h​a​r​a​c​t​e​r
@@ -270,6 +290,24 @@ export type TranslationFunctions = {
 		 * Exiting...
 		 */
 		exit: () => LocalizedString
+	}
+	update: {
+		/**
+		 * Checking for updates...
+		 */
+		checking: () => LocalizedString
+		/**
+		 * Downloading update {version}...
+		 */
+		downloading: (arg: { version: string }) => LocalizedString
+		/**
+		 * Installing update {version}...
+		 */
+		installing: (arg: { version: string }) => LocalizedString
+		/**
+		 * Duplicis will restart when the update finishes.
+		 */
+		restart: () => LocalizedString
 	}
 	auth: {
 		/**

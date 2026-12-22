@@ -15,6 +15,12 @@ const ptBR = {
     results: 'Plugins carregados {total:number}/{found:number} em {time:number}',
     exit: 'Saindo...',
   },
+  update: {
+    checking: 'Procurando atualizações...',
+    downloading: 'Baixando a atualização {version:string}...',
+    installing: 'Instalando a atualização {version:string}...',
+    restart: 'O Duplicis será reiniciado quando a atualização terminar.',
+  },
   auth: {
     new_character: 'novo personagem',
     login: 'entrar',
